@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>کلینیک دکتر مائده جوانی - پوست، مو و زیبایی</title>
+  <style>
+    :root{
+      --bg:#fcfcfd; --card:#fff; --accent:#d81e5b; --text:#333;
+      --btn-bg:#d81e5b; --btn-hover:#b01748;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Vazir", "Helvetica Neue", Arial, sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+      direction: rtl;
+    }
+    header{
+      background:var(--accent);
+      color:#fff;
+      padding:30px 16px;
+      text-align:center;
+    }
+    header h1{
+      margin:0 0 6px;
+      font-size:2rem;
+      font-weight: 700;
+    }
+    header p{
+      margin:0;
+      font-size:1.1rem;
+      font-weight: 400;
+    }
+    nav{
+      margin-top: 18px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+    }
+    nav a{
+      text-decoration:none;
+      color:#fff;
+      font-weight: 600;
+      background:rgba(255 255 255 / 0.2);
+      padding: 8px 18px;
+      border-radius: 25px;
+      transition: background 0.3s;
+    }
+    nav a:hover{
+      background:rgba(255 255 255 / 0.4);
+    }
+    .container{
+      max-width: 960px;
+      margin: 30px auto;
+      padding: 0 16px;
+    }
+    .card{
+      background: var(--card);
+      padding: 24px 20px;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgb(20 20 40 / 0.06);
+      margin-bottom: 24px;
+    }
+    h2{
+      margin-top:0;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 1.8rem;
+      margin-bottom: 14px;
+    }
+    ul{
+      padding-right: 20px;
+      margin: 0;
+      list-style: inside disc;
+      color: #444;
+      font-weight: 500;
+      font-size: 1.1rem;
+    }
+    ul li{
+      margin-bottom: 10px;
+    }
+    p.contact-info{
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 8px 0;
+    }
+    form input, form textarea{
+      width: 100%;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      border: 1.8px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.3s;
+      resize: vertical;
+    }
+    form input:focus, form textarea:focus{
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 6px var(--accent);
+    }
+    form button{
+      background: var(--btn-bg);
+      color: white;
+      border: none;
+      padding: 14px 22px;
+      font-size: 1.1rem;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 700;
+      transition: background 0.3s;
+      width: 100%;
+    }
+    form button:hover{
+      background: var(--btn-hover);
+    }
+    footer{
+      text-align: center;
+      padding: 18px 10px;
+      font-size: 0.9rem;
+      color: #888;
+      background: #f1f1f1;
+    }
+    /* تصاویر بخش خدمات */
+    .services-images{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+      margin-top: 18px;
+    }
+    .services-images img{
+      max-width: 140px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .services-images img:hover{
+      transform: scale(1.07);
+    }
+
+    @media(min-width: 700px){
+      header h1{
+        font-size: 2.8rem;
+      }
+      .container{
+        padding: 0 30px;
+      }
+    }
+  </style>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+  <header>
+    <h1>کلینیک دکتر مائده جوانی</h1>
+    <p>مرکز تخصصی پوست، مو و زیبایی در مشهد</p>
+    <nav>
+      <a href="#about">درباره ما</a>
+      <a href="#services">خدمات</a>
+      <a href="#contact">تماس</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section id="about" class="card">
+      <h2>درباره کلینیک ما</h2>
+      <p>کلینیک دکتر مائده جوانی، واقع در مشهد خیابان صیاد شیرازی، با تیم متخصص و دستگاه‌های پیشرفته، بهترین خدمات جوانسازی، پوست و مو را به شما ارائه می‌دهد. هدف ما، کمک به زیبایی طبیعی و سلامت پوست و موی شماست.</p>
+    </section>
+
+    <section id="services" class="card">
+      <h2>خدمات ما</h2>
+      <ul>
+        <li><strong>تزریق بوتاکس:</strong> خط لبخند، خط اخم، تمام صورت</li>
+        <li><strong>خدمات ژل و فیلر:</strong> حذف چروک‌های پنجه کلاغی دور چشم و پیشانی</li>
+        <li><strong>هایفوتراپی:</strong> فرم‌دهی صورت، لیفت، زاویه‌سازی فک و فرم‌دهی چهره با جدیدترین دستگاه</li>
+        <li><strong>کاشت مو و لیزر موهای زاید</strong></li>
+        <li><strong>مزو تراپی پوست و مو:</strong> کمک به شادابی و طراوت یکدست پوست</li>
+      </ul>
+
+      <div class="services-images" aria-label="تصاویر خدمات کلینیک">
+        <img src="https://images.unsplash.com/photo-1611426237163-61e97d4a302f?auto=format&fit=crop&w=300&q=80" alt="تزریق بوتاکس" title="تزریق بوتاکس">
+        <img src="https://images.unsplash.com/photo-1614282634350-0e6e8e87f75a?auto=format&fit=crop&w=300&q=80" alt="خدمات ژل و فیلر" title="خدمات ژل و فیلر">
+        <img src="https://images.unsplash.com/photo-1600185361500-f8ebafca1a67?auto=format&fit=crop&w=300&q=80" alt="هایفوتراپی" title="هایفوتراپی">
+        <img src="https://images.unsplash.com/photo-1588776814546-82a7d7b85b82?auto=format&fit=crop&w=300&q=80" alt="کاشت مو و لیزر" title="کاشت مو و لیزر">
+        <img src="https://images.unsplash.com/photo-1613772477913-9cdbdca8e6a3?auto=format&fit=crop&w=300&q=80" alt="مزو تراپی پوست و مو" title="مزو تراپی پوست و مو">
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>تماس با ما</h2>
+      <p class="contact-info">📍 مشهد، خیابان صیاد شیرازی</p>
+      <p class="contact-info">📞 تلفن رزرو: <a href="tel:+989125878028">۰۹۱۲۵۸۷۸۰۲۸</a> و <a href="tel:+989367898178">۰۹۳۶۷۸۹۸۱۷۸</a></p>
+      <p>لطفاً برای رزرو وقت از طریق شماره تلفن‌های بالا تماس بگیرید یا فرم زیر را تکمیل کنید:</p>
+      <form onsubmit="alert('پیام شما ارسال شد. با شما تماس خواهیم گرفت.'); return false;">
+        <input type="text" name="name" placeholder="نام شما" required />
+        <input type="email" name="email" placeholder="ایمیل شما" required />
+        <textarea name="message" rows="5" placeholder="پیام شما" required></textarea>
+        <button type="submit">ارسال پیام</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    © <span id="year"></span> کلینیک دکتر مائده جوانی — ساخته‌شده با هوش مصنوعی
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
